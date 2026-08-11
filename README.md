@@ -1,4 +1,4 @@
-# Fast-Load-Fast-Query
+# Fast-Load & Fast-Query
 
 A study and analysis of Goetz Graefe's 2009 paper **"Fast Loads and Fast Queries"**, which addresses the trade-off between fast data loading and efficient query processing in analytical databases.
 
